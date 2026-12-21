@@ -1,12 +1,6 @@
 {
     "keys":  [
                  {
-                     "hash":  "4528DED5E212E4AA1F6E9DB7D34FC920A988AAFCDE031240E8A08EA698067211",
-                     "expiry":  "2027-01-21T01:52:04.3854140+01:00",
-                     "type":  "1 Monat",
-                     "created":  "2026-12-21T01:52:04.6059318+01:00"
-                 },
-                 {
                      "hash":  "57411ACEB8CD1A24B5EA916AA7A493AB5C08B321ADC51902E3960828E8634FEF",
                      "expiry":  "LIFETIME",
                      "type":  "Lifetime",
